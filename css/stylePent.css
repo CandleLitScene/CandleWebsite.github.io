@@ -1,3 +1,39 @@
+section.bib {
+  text-align: center;
+  text-align: left;
+  margin: 0% 20%;
+}
+
+section.TOC {
+  line-height: 1;
+
+  + a:hover, a:active, a:visited, a:link {
+    text-decoration:solid;
+    color: orange;
+    font-size: large;  
+  }
+}
+
+section.notes {
+  text-indent: -2em;
+  margin-left: 2em;
+}
+
+section.poem {
+   line-height: 1.5;
+   text-indent: -2em each-line;
+    margin-left: 20%;
+    margin-right: 20%;
+    font-size: larger;
+
+    + a:hover, a:active, a:visited, a:link {
+      text-decoration:solid;
+      color: orange;
+    }
+}
+
+
+
 a.link:hover, a.link:active {
     text-decoration: underline;
 }
@@ -16,6 +52,12 @@ a.asteriskLink:visited, a.asteriskLink:link {
   color: orange;
   text-decoration: solid;
 }
+
+/* a.TOCLink:hover, a.TOCLink:active, a.TOCLink:visited, a.TOCLink:link {
+  text-decoration:solid;
+  color: orange;
+  font-size: large;  
+} */
 
 body {
     font-family: Book Antiqua, Palatino, Palatino Linotype, Palatino LT STD, Georgia, serif;
@@ -91,11 +133,6 @@ p.hanging {
   text-indent: -22px ;
 } 
 
-section.bib {
-    text-align: center;
-    text-align: left;
-    margin: 0% 20%;
-}
 
 a.footnote:visited, a.footnote:link {
     color: orange;

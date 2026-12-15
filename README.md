@@ -1,1 +1,1 @@
-I am making a website for my own personal use.
+The personal website of O.T. Hughes.
