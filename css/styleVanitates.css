@@ -219,10 +219,18 @@ div.intro {
 
 section.images {
     text-align: left;
-    display: block;
+    display:block;
   margin-left: auto;
   margin-right: auto;
   width: 70%;
+}
+
+p.quote {
+  text-align: center;
+  width: 80%;
+  display: block;
+margin-left: auto;
+margin-right: auto;
 }
 
 p.spoiler {
@@ -335,6 +343,13 @@ figcaption {
       img.thumb {
         width: 100%;
       
+      }
+
+      p.quote {
+        width: 80%;
+        display: block;
+      margin-left: auto;
+      margin-right: auto;
       }
     
 }
